@@ -4,6 +4,6 @@ Project Pages define the goals of each Milestone and identify current progress.
 
 | Project Page | Target Date  | Current Sprint |  Platform Version |
 |--------------|-------------|----------------|----------------|
-| [Toolbox 1.9.0](https://github.com/docker/toolbox/wiki/1.9.0-Milestone-Project-Page) | 10/13/2015 | |  Docker 1.9.0 |
-|[Toolbox 1.8.0](https://github.com/docker/toolbox/wiki/1.8.0-Milestone-Project-Page) | 08/11/2015 | [Sprint 20 ](https://github.com/docker/toolbox/wiki/1.8.0-Milestone-Project-Page#sprint-20) |  Docker 1.8.0 |
+| [Toolbox 1.9.0](https://github.com/docker/toolbox/wiki/1.9.0-Milestone-Project-Page) | 10/13/2015 |[Sprint 22 ](https://github.com/docker/toolbox/wiki/1.9.0-Milestone-Project-Page#sprint-22) |  Docker 1.9.0 |
+|[Toolbox 1.8.0](https://github.com/docker/toolbox/wiki/1.8.0-Milestone-Project-Page) | 08/11/2015 |  |  Docker 1.8.0 |
 
