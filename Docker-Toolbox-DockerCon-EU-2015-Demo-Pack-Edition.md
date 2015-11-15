@@ -6,7 +6,7 @@ The Docker Toolbox DockerCon EU 2015 Demo Pack edition is a standard release of 
 
 ## Using the Docker Toolbox Demo Pack Edition
 
-### Simple Docker Push Signing Example
+#### Simple Docker Push Signing Example
 
 ```
 export DOCKER_CONTENT_TRUST=1
@@ -15,20 +15,20 @@ docker-x tag alpine <username>/alpine:latest
 docker-x push <username>/alpine:latest
 ```
 
-### Generating a new key inside of your YubiKey
+#### Generating a new key inside of your YubiKey
 
 ```
 notary key generate
 ```
 
-### Listing keys inside of your YubiKey
+#### Listing keys inside of your YubiKey
 ```
 notary key list
 ```
 
 - View the official Docker docs on [content trust](http://docs.docker.com/engine/security/trust/content_trust/)
 
-## Uninstalling the Demo Pack pieces of this Toolbox.
+## Uninstalling the additional demo pack content
 
 ```
 rm -r /usr/local/docker-experimental
