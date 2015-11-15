@@ -26,7 +26,9 @@ notary key generate
 notary key list
 ```
 
-- View the official Docker docs on [content trust](http://docs.docker.com/engine/security/trust/content_trust/)
+#### More Information
+
+View the official Docker Content Trust [docs](http://docs.docker.com/engine/security/trust/content_trust/)
 
 ## Uninstalling the additional demo pack content
 
