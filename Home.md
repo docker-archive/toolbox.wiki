@@ -1,9 +1,1 @@
-## Toolbox Project Planning
-
-Project Pages define the goals of each Milestone and identify current progress.
-
-| Project Page | Target Date  | Current Sprint |  Platform Version |
-|--------------|-------------|----------------|----------------|
-| [Toolbox 1.9.0](https://github.com/docker/toolbox/wiki/1.9.0-Milestone-Project-Page) | 10/29/2015 |[Sprint 26 ](https://github.com/docker/toolbox/wiki/1.9.0-Milestone-Project-Page) |  Docker 1.9.0 |
-|[Toolbox 1.8.0](https://github.com/docker/toolbox/wiki/1.8.0-Milestone-Project-Page) | 08/11/2015 |  |  Docker 1.8.0 |
-
+## Toolbox Home
