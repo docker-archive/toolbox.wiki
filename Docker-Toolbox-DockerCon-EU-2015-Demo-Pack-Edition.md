@@ -1,16 +1,19 @@
 ![Image](https://cloud.githubusercontent.com/assets/251292/11171634/401f9ad4-8bf5-11e5-99a4-bd2313a24002.png)
 
-### [Download Here](https://s3.eu-central-1.amazonaws.com/docker-toolbox-demopack/DockerToolbox-dockercon-demopack-edition-1.9.0d.pkg)
+## Installing (Mac OS X Only)
 
-The Docker Toolbox DockerCon EU 2015 Demo Pack edition is a standard release of Docker Toolbox `1.9.0d` that also includes support for hardware with Docker Content Trust. It installs two additional binaries:
+- Install the [Docker Toolbox](https://github.com/docker/toolbox/releases/latest)
+- [Download the Demo Pack Here](https://github.com/docker/toolbox/releases/download/v1.9.1/DockerToolbox-dockercon-demopack.pkg)
+
+The demo pack installs two additional binaries:
 - `docker-x`, docker experimental
 - `notary`
 
-## Using the Docker Toolbox Demo Pack Edition
+## Using the Docker Toolbox Demo Pack
 
 #### Set up a Docker Environment
 
-First, set up a Docker Environment. The easiest way to do this is using the `Docker Quickstart Terminal` applet bundled with the Toolbox.
+First, set up a Docker Environment. The easiest way to do this is using the `Docker Quickstart Terminal` applet bundled with the Docker Toolbox.
 
 #### Simple Docker Push Signing Example
 
