@@ -6,6 +6,7 @@
 - [Download the Demo Pack Here](https://github.com/docker/toolbox/releases/download/v1.9.1/DockerToolbox-dockercon-demopack.pkg)
 
 The demo pack installs two additional binaries:
+
 1. `docker-x`, docker experimental
 2. `notary`
 
